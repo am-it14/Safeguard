@@ -26,7 +26,7 @@ def _get_client():
             _client = genai.Client(api_key=api_key)
         else:
             genai_legacy.configure(api_key=api_key)
-            _client = genai_legacy.GenerativeModel("gemini-1.5-flash")
+            _client = genai_legacy.GenerativeModel("gemini-2.5-flash")
     return _client
 
 
